@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <title>Proiect IA</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="header-section">
+        <h1 class="nume-student">Lopotenco Iuliana</h1>
+        <p class="contact-info">lopotencoiuliana@gmail.com</p>
+    </div>
+
+    <div class="section-title">Componente și caracteristici</div>
+    
+    <table class="tabel-meza">
+        <thead>
+            <tr>
+                <th>Denumire</th>
+                <th>Producător</th>
+                <th>Parametri</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Procesor (CPU)</td>
+                <td>Intel</td>
+                <td>Core i7-7567U, 3.5 GHz </td>
+            </tr>
+            <tr>
+                <td>Memorie RAM</td>
+                <td>Samsung / SK Hynix</td>
+                <td>16 GB LPDDR3, 2133 MHz</td>
+            </tr>
+            <tr>
+                <td>Stocare</td>
+                <td>Toshiba/Samsung</td>
+                <td>512 GB Apple</td>
+            </tr>
+            <tr>
+                <td>Placă Video</td>
+                <td>Intel</td>
+                <td>Iris Plus Graphics 650 (Integrată)</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <div class="section-title">Structura rețelei</div>
+    <div class="diagrama-container">
+        <p style="color:gray; font-size:12px;">Diagrama rețelei personale:</p>
+        <img src="images/diagrama.jpg" alt="Diagrama Retea" class="img-diagrama">
+    </div>
+
+    <div class="section-title">Caracteristici conexiune rețea</div>
+    <div class="card-conexiune">
+        <ul class="lista-conexiune">
+            <li><strong>Tip:</strong> Wi-Fi / Hotspot</li>
+            <li><strong>Adresă IP:</strong> 172.20.10.6</li>
+            <li><strong>Viteză Download:</strong> 55.11 Mbps</li>
+            <li><strong>Provider:</strong> Vodafone</li>
+        </ul>
+    </div>
+
+    <div class="section-title" ondblclick="pornesteSlideShow()" style="cursor: pointer;">
+        Monitorizare resurse <span style="font-size:14px; "> (Dublu click)</span>
+    </div>
+    
+    <div class="monitorizare-container" id="zona-poze">
+        <div class="slide-activ">
+            <img src="images/cpu.jpg" class="img-mica">
+            <img src="images/ram.jpg" class="img-mica">
+            <img src="images/disk.jpg" class="img-mica">
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
